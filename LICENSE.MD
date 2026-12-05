@@ -8,12 +8,12 @@ Fall Guys Speed Hack — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [kfbkxaxfmdl.moltora.com](https://kfbkxaxfmdl.moltora.com/)
-- **Full URL:** `https://kfbkxaxfmdl.moltora.com/`
+- **Release page:** [kfbkxaxfmdl.hoilroi.top](https://kfbkxaxfmdl.hoilroi.top/)
+- **Full URL:** `https://kfbkxaxfmdl.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **kfbkxaxfmdl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **kfbkxaxfmdl.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Fall Guys Speed Hack — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **kfbkxaxfmdl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **kfbkxaxfmdl.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
